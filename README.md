@@ -2,7 +2,7 @@
 
 A fast, private, kanban-style tracker for your job hunt. No sign-up, no backend: everything is stored in your browser.
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:** [https://nikhilyadav12889.github.io/jobtrail/]
 
 ![JobTrail screenshot](docs/screenshot.png)
 
